@@ -1,0 +1,51 @@
+<?php
+
+return [
+    'required' => 'Il campo :attribute è obbligatorio.',
+    'email' => 'Il campo :attribute deve essere un indirizzo email valido.',
+    'unique' => 'Il valore del campo :attribute è già in uso.',
+    'confirmed' => 'La conferma del campo :attribute non corrisponde.',
+    'min' => [
+        'string' => 'Il campo :attribute deve contenere almeno :min caratteri.',
+        'numeric' => 'Il campo :attribute deve essere almeno :min.',
+        'array' => 'Il campo :attribute deve contenere almeno :min elementi.',
+    ],
+    'max' => [
+        'string' => 'Il campo :attribute non può superare :max caratteri.',
+        'numeric' => 'Il campo :attribute non può superare :max.',
+        'array' => 'Il campo :attribute non può contenere più di :max elementi.',
+    ],
+    'numeric' => 'Il campo :attribute deve essere un numero.',
+    'integer' => 'Il campo :attribute deve essere un numero intero.',
+    'in' => 'Il valore selezionato per :attribute non è valido.',
+    'exists' => 'Il valore selezionato per :attribute non è valido.',
+    'string' => 'Il campo :attribute deve essere una stringa.',
+    'password' => [
+        'letters' => 'La password deve contenere almeno una lettera.',
+        'mixed' => 'La password deve contenere maiuscole e minuscole.',
+        'numbers' => 'La password deve contenere almeno un numero.',
+        'symbols' => 'La password deve contenere almeno un simbolo.',
+        'uncompromised' => 'La password scelta è comparsa in una violazione di dati. Scegline un\'altra.',
+    ],
+
+    'attributes' => [
+        'name' => 'nome',
+        'email' => 'email',
+        'password' => 'password',
+        'full_name' => 'nome e cognome',
+        'phone' => 'telefono',
+        'address' => 'indirizzo',
+        'city' => 'città',
+        'postal_code' => 'CAP',
+        'country' => 'paese',
+        'payment_method' => 'metodo di pagamento',
+        'notes' => 'note',
+        'rating' => 'valutazione',
+        'title' => 'titolo',
+        'body' => 'testo della recensione',
+        'quantity' => 'quantità',
+        'q' => 'ricerca',
+        'min' => 'prezzo minimo',
+        'max' => 'prezzo massimo',
+    ],
+];
